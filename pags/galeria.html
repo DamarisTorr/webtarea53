@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galería</title>
+
+<link rel="stylesheet" href="../css/bootstrap.min.css">
+<script src="../js/bootstrap.bundle.min.js"></script>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+<div class="contenedor">
+
+<!-- TITULO -->
+<div class="titulo bg-primary text-white text-center p-3">
+<h1>GALERÍA DEL TRABAJO</h1>
+</div>
+
+<!-- MENU -->
+<div class="menu">
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+<div class="container-fluid">
+<a class="navbar-brand" href="../index.html">MENÚ</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav">
+<li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+<li class="nav-item"><a class="nav-link" href="historia.html">Historia</a></li>
+<li class="nav-item"><a class="nav-link" href="derechos.html">Derechos</a></li>
+<li class="nav-item"><a class="nav-link active">Galería</a></li>
+<li class="nav-item"><a class="nav-link" href="feriado.html">Feriado</a></li>
+<li class="nav-item"><a class="nav-link" href="personajes.html">Personajes</a></li>
+<li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+
+</ul>
+</div>
+</div>
+</nav>
+</div>
+
+<!-- CONTENIDO -->
+<div class="contenido container my-4">
+
+<!-- ALERT -->
+<div class="alert alert-primary text-center">
+📸 Imágenes representativas de diferentes trabajos
+</div>
+
+<!-- BADGES -->
+<div class="text-center mb-4">
+<span class="badge bg-success">Oficios</span>
+<span class="badge bg-warning text-dark">Profesiones</span>
+<span class="badge bg-danger">Esfuerzo</span>
+<span class="badge bg-dark">Trabajo</span>
+<span class="badge bg-info">Dedicación</span>
+</div>
+
+<!-- GRID DE CARDS -->
+<div class="row g-4 mb-4">
+
+<div class="col-md-4">
+<div class="card shadow">
+<img src="../img/2.jpg" class="card-img-top">
+<div class="card-body">Obrero</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card shadow">
+<img src="../img/3.jpg" class="card-img-top">
+<div class="card-body">Maestro</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card shadow">
+<img src="../img/4.jpg" class="card-img-top">
+<div class="card-body">Médico</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card shadow">
+<img src="../img/3652d1432ef402574fe256fca4c086a7.jpg" class="card-img-top">
+<div class="card-body">Ingeniero</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card shadow">
+<img src="../img/b8d3c5f5c4c765fa47f12ba8b7fadca2.jpg" class="card-img-top">
+<div class="card-body">Agricultor</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card shadow">
+<img src="../img/snoop.jpg" class="card-img-top">
+<div class="card-body">Constructor</div>
+</div>
+</div>
+
+</div>
+
+<!-- CARRUSEL -->
+<div id="galeriaCarrusel" class="carousel slide mb-4">
+<div class="carousel-inner">
+
+<div class="carousel-item active">
+<img src="../img/images (1).jpg" class="d-block w-100">
+</div>
+
+<div class="carousel-item">
+<img src="../img/images.jpg" class="d-block w-100">
+</div>
+
+<div class="carousel-item">
+<img src="../img/d7c30482d3139dc211ac94c27d35173e.jpg" class="d-block w-100">
+</div>
+
+</div>
+</div>
+
+<!-- ACORDEON -->
+<div class="accordion mb-4">
+
+<div class="accordion-item">
+<button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#g1">
+Tipos de trabajos
+</button>
+<div id="g1" class="collapse show">
+<div class="accordion-body">
+Existen trabajos manuales, técnicos y profesionales.
+</div>
+</div>
+</div>
+
+<div class="accordion-item">
+<button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#g2">
+Importancia
+</button>
+<div id="g2" class="collapse">
+<div class="accordion-body">
+Todos los trabajos aportan a la sociedad.
+</div>
+</div>
+</div>
+
+</div>
+
+<!-- BOTONES -->
+<div class="text-center mb-4">
+<button class="btn btn-primary">Ver</button>
+<button class="btn btn-success">Guardar</button>
+<button class="btn btn-warning">Editar</button>
+<button class="btn btn-danger">Eliminar</button>
+<button class="btn btn-dark">Otro</button>
+</div>
+
+<!-- MODAL -->
+<div class="text-center mb-4">
+<button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#modalGaleria">
+Abrir imagen
+</button>
+</div>
+
+<div class="modal fade" id="modalGaleria">
+<div class="modal-dialog">
+<div class="modal-content">
+<div class="modal-header">
+<h5>Galería</h5>
+</div>
+<div class="modal-body">
+Explora más imágenes del trabajo.
+</div>
+</div>
+</div>
+</div>
+
+<!-- PAGINACIÓN -->
+<nav class="d-flex justify-content-center">
+<ul class="pagination">
+<li class="page-item"><a class="page-link">1</a></li>
+<li class="page-item"><a class="page-link">2</a></li>
+<li class="page-item"><a class="page-link">3</a></li>
+</ul>
+</nav>
+
+</div>
+
+<!-- FOOTER -->
+<div class="pie bg-dark text-white text-center p-3">
+DAMARIS TORREZ, 2026
+</div>
+
+</div>
+</body>
+</html>
+</html>

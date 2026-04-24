@@ -1,0 +1,61 @@
+/* FONDO GENERAL */
+body{
+    background-color:#0f172a;
+    color:#e5e7eb;
+}
+
+/* ENCABEZADO */
+.titulo{
+    background: linear-gradient(90deg,#111827,#7f1d1d);
+    color:white;
+    padding:20px;
+}
+
+/* NAVBAR */
+.navbar{
+    background-color:#020617 !important;
+}
+
+.navbar .nav-link{
+    color:#cbd5f5 !important;
+}
+
+.navbar .nav-link:hover{
+    color:#f87171 !important;
+}
+
+/* CONTENIDO */
+.contenido{
+    background-color:#020617;
+    padding:20px;
+    border-radius:10px;
+}
+
+/* CARDS */
+.card{
+    background-color:#1e293b;
+    color:white;
+    border:none;
+}
+
+.card:hover{
+    transform:scale(1.03);
+}
+
+/* BOTONES */
+.btn{
+    margin:5px;
+}
+
+/* FOOTER */
+.pie{
+    background-color:#020617;
+    color:white;
+    padding:15px;
+}
+
+/* MODAL */
+.modal-content{
+    background-color:#1e293b;
+    color:white;
+}

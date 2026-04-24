@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Día del Trabajador</title>
+
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<script src="js/bootstrap.bundle.min.js"></script>
+
+<style>
+body{
+    background-color: #0f172a;
+    color: white;
+    font-family: Arial;
+}
+
+.titulo{
+    background: linear-gradient(90deg,#dc2626,#7f1d1d);
+    padding: 20px;
+}
+
+.card{
+    background-color: #1e293b;
+    color: white;
+    border: none;
+    transition: transform 0.3s;
+}
+
+.card:hover{
+    transform: scale(1.05);
+}
+
+.pie{
+    background-color: #020617;
+}
+
+.navbar{
+    background-color: #020617 !important;
+}
+
+.btn{
+    margin: 5px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<!-- TITULO -->
+<div class="titulo text-center">
+<h1>DÍA DEL TRABAJADOR</h1>
+<p>Trabajo • Esfuerzo • Derechos</p>
+</div>
+
+<!-- NAVBAR COMPLETO -->
+<div class="menu">
+<nav class="navbar navbar-expand-lg navbar-dark">
+<div class="container-fluid">
+
+<a class="navbar-brand" href="#">MENÚ</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav mx-auto">
+
+<li class="nav-item"><a class="nav-link active" href="#">Inicio</a></li>
+<li class="nav-item"><a class="nav-link" href="pags/historia.html">Historia</a></li>
+<li class="nav-item"><a class="nav-link" href="pags/derechos.html">Derechos</a></li>
+<li class="nav-item"><a class="nav-link" href="pags/galeria.html">Galería</a></li>
+<li class="nav-item"><a class="nav-link" href="pags/personajes.html">Personajes</a></li>
+<li class="nav-item"><a class="nav-link" href="pags/feriado.html">Feriado</a></li>
+<li class="nav-item"><a class="nav-link" href="pags/contacto.html">Contacto</a></li>
+
+</ul>
+
+</div>
+</div>
+</nav>
+</div>
+
+<!-- CONTENIDO -->
+<div class="container my-5">
+
+<!-- CARDS -->
+<div class="row mb-5">
+
+<div class="col-md-4">
+<div class="card shadow">
+<img src="img/trabajo.webp" class="card-img-top">
+<div class="card-body">
+<h5>1 de Mayo</h5>
+<p>Día internacional del trabajador.</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card shadow">
+<img src="img/distintost.jpeg" class="card-img-top">
+<div class="card-body">
+<h5>Profesiones</h5>
+<p>Todos los trabajos son importantes.</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card shadow">
+<img src="img/trabajo.webp" class="card-img-top">
+<div class="card-body">
+<h5>Derechos</h5>
+<p>Protección para todos los trabajadores.</p>
+</div>
+</div>
+</div>
+
+</div>
+
+<!-- CARRUSEL -->
+<div id="carrusel" class="carousel slide mb-5">
+
+<div class="carousel-inner">
+
+<div class="carousel-item active">
+<img src="img/2.jpg" class="d-block w-100">
+</div>
+
+<div class="carousel-item">
+<img src="img/3.jpg" class="d-block w-100">
+</div>
+
+<div class="carousel-item">
+<img src="img/4.jpg" class="d-block w-100">
+</div>
+
+</div>
+
+</div>
+
+<!-- BOTONES -->
+<div class="text-center mb-5">
+<button class="btn btn-primary">Información</button>
+<button class="btn btn-success">Aceptar</button>
+<button class="btn btn-warning">Aviso</button>
+<button class="btn btn-danger">Eliminar</button>
+<button class="btn btn-dark">Otro</button>
+</div>
+
+<!-- MODAL -->
+<div class="text-center mb-5">
+<button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#modalInicio">
+Ver más
+</button>
+</div>
+
+<div class="modal fade" id="modalInicio">
+<div class="modal-dialog">
+<div class="modal-content bg-dark text-white">
+
+<div class="modal-header">
+<h5>Información</h5>
+</div>
+
+<div class="modal-body">
+Proyecto Bootstrap sobre el Día del Trabajador.
+</div>
+
+</div>
+</div>
+</div>
+
+</div>
+
+<!-- FOOTER -->
+<div class="pie text-center p-3">
+<h5>DAMARIS TORREZ, 2026</h5>
+</div>
+
+</div>
+
+</body>
+</html>
